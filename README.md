@@ -1,10 +1,10 @@
 # Gua Project 総合案内
 
-Gua、Gua Playtest、Gua QA、Gua Cloud の役割と、Godot・Unity のサンプルを紹介する日本語サイトです。製品ごとの手順や仕様は各プロジェクトのドキュメントへ案内します。
+Gua、Gua Playtest、Gua QA、Gua Cloud の役割と、Godot・Unity のサンプルを紹介する英語・日本語のサイトです。製品ごとの手順や仕様は各プロジェクトのドキュメントへ案内します。
 
 ## 編集と確認
 
-本文とリンクは `docs/index.html`、配色とレイアウトは `docs/style.css` にあります。ビルドは不要です。`docs/index.html` をブラウザーで開くか、リポジトリ直下で `python -m http.server 8000 --directory docs` を実行して [ローカルサイト](http://localhost:8000/) を確認できます。
+本文とリンクは英語版が `docs/index.html`、日本語版が `docs/ja/index.html`、配色とレイアウトは `docs/style.css` にあります。ビルドは不要です。リポジトリ直下で `python -m http.server 8000 --directory docs` を実行して [ローカルサイト](http://localhost:8000/) を確認できます。ルートの `/` は英語版、`/ja/` は日本語版です。GitHub Pages のプロジェクト URL でも、公開パスを基準に同じ構成で表示します。
 
 ## GitHub Pages
 

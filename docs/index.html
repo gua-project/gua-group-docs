@@ -1,28 +1,28 @@
 <!doctype html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Gua Project はゲームの UI 自動化、プレイテスト、QA の実行と結果共有を支えるプロジェクト群です。目的に合わせてツールとサンプルを探せます。">
-<title>Gua Project | ゲームテストの総合案内</title>
+<meta name="description" content="Explore Gua Project tools and samples for game UI automation, playtesting, running tests, and sharing results.">
+<title>Gua Project | Game testing tools</title>
 <link rel="icon" href="./mark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-<a class="skip" href="#main">本文へ移動</a>
-<header><a class="brand" href="./"><img src="./mark.svg" alt="" width="32" height="32"> Gua Project</a><nav aria-label="主要ナビゲーション"><a href="#projects">プロジェクト</a><a href="#samples">サンプル</a><a href="https://github.com/gua-project">GitHub ↗</a><a class="discord-button" href="https://discord.gg/B495mwsTKK">Discord</a></nav></header>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="./"><img src="./mark.svg" alt="" width="32" height="32"> Gua Project</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#samples">Samples</a><a href="https://github.com/gua-project">GitHub ↗</a><a class="discord-button" href="https://discord.gg/B495mwsTKK">Discord</a><a href="./ja/" hreflang="ja" lang="ja">日本語</a></nav></header>
 <main id="main">
-<section class="hero"><div><p class="label">GUA PROJECT &nbsp; / &nbsp; OVERVIEW</p><h1>ゲームの動作を、<br>確かめる。</h1><p class="lead">Gua Project は、ゲーム開発者が実行中のゲームを操作し、テストを繰り返し、その結果をチームで確認するためのツールを開発しています。</p><a class="button" href="#projects">目的からツールを探す ↓</a></div>
-<figure><figcaption><span class="dot"></span> SEMANTIC UI TREE <small>構造の例</small></figcaption><div class="screen"><span class="label">GAME VIEW</span><strong>タイトル画面</strong><span class="mock">▶ &nbsp; はじめる</span></div><pre>TitleScreen
+<section class="hero"><div><p class="label">GUA PROJECT &nbsp; / &nbsp; OVERVIEW</p><h1>Put your game<br>to the test.</h1><p class="lead">Gua Project builds tools to interact with a running game, repeat tests across builds, and review the results with your team.</p><a class="button" href="#projects">Find a tool ↓</a></div>
+<figure><figcaption><span class="dot"></span> SEMANTIC UI TREE <small>Example</small></figcaption><div class="screen"><span class="label">GAME VIEW</span><strong>Title screen</strong><span class="mock">▶ &nbsp; Start</span></div><pre>TitleScreen
 └─ Button
-   ├─ name     <b>はじめる</b>
+   ├─ name     <b>Start</b>
    └─ enabled  <b>true</b></pre></figure></section>
-<section id="projects"><p class="label">01 &nbsp; / &nbsp; PROJECTS</p><h2>目的から選ぶ</h2><p>共通の土台は、ゲームが公開した UI や状態を読み取り、操作できるプロトコル「Gua」です。</p><div class="grid">
-<article><p class="label">01 &nbsp; / &nbsp; PROTOCOL</p><h3>Gua</h3><strong>ゲームに自動操作を組み込む</strong><p>ボタンを名前や役割で探して押し、画面が変わったかを確かめます。Godot と Unity への導入方法や、ゲームが外部に公開する情報の仕組みを解説しています。</p><a href="https://core.gua-project.dev/">Gua のドキュメント ↗</a></article>
-<article><p class="label">02 &nbsp; / &nbsp; PLAYTEST</p><div class="project-heading"><h3>Gua Playtest</h3><span class="paper-note">開発中</span></div><strong>プレイヤー視点で動作を調べる</strong><p>ゲームがプレイヤー向けに公開した UI を外部から観察し、台本に沿った操作を試せます。実行例を通して、観察や操作の記録方法を確認できます。</p><a href="https://github.com/gua-project/gua-playtest">Playtest の実行例 ↗</a></article>
-<article><p class="label">03 &nbsp; / &nbsp; TEST RUNNER</p><div class="project-heading"><h3>Gua QA</h3><span class="paper-note paper-note-release">近日中リリース</span></div><strong>ゲームのテストを実行する</strong><p>UI テストや画像比較を実行し、レポートをまとめるための CLI と Runner です。開発端末での実行や、Gua Cloud との接続方法を案内しています。</p><a href="https://github.com/gua-project/gua-qa/blob/main/docs/cli.md">QA の CLI ガイド ↗</a></article>
-<article><p class="label">04 &nbsp; / &nbsp; RESULTS</p><div class="project-heading"><h3>Gua Cloud</h3><span class="paper-note paper-note-release">近日中リリース</span></div><strong>テスト結果をチームで確認する</strong><p>自分たちの Runner で実行したテストの履歴と成果物を共有します。UI テストの結果や画像比較の差分を、プロジェクトごとに確認できます。</p><a href="https://cloud.gua-project.dev/">Gua Cloud のサイト ↗</a></article>
+<section id="projects"><p class="label">01 &nbsp; / &nbsp; PROJECTS</p><h2>Choose a tool</h2><p>The tools share a protocol called Gua. It lets them read the UI and state a game exposes and interact with its controls.</p><div class="grid">
+<article><p class="label">01 &nbsp; / &nbsp; PROTOCOL</p><h3>Gua</h3><strong>Add automation to your game</strong><p>Find a button by name or role, press it, and check the next screen. The guide explains how to integrate Gua with Godot or Unity and choose what your game exposes.</p><a href="https://core.gua-project.dev/">Read the Gua docs ↗</a></article>
+<article><p class="label">02 &nbsp; / &nbsp; PLAYTEST</p><div class="project-heading"><h3>Gua Playtest</h3><span class="paper-note">In development</span></div><strong>Test from the player’s perspective</strong><p>Observe the UI your game exposes to players and follow a scripted sequence of actions. The examples show how to record what the playtest sees and does.</p><a href="https://github.com/gua-project/gua-playtest">Explore Playtest examples ↗</a></article>
+<article><p class="label">03 &nbsp; / &nbsp; TEST RUNNER</p><div class="project-heading"><h3>Gua QA</h3><span class="paper-note paper-note-release">Coming soon</span></div><strong>Run your game tests</strong><p>Use the CLI and Runner to run UI tests, compare images, and collect reports. The guide covers local runs and connecting to Gua Cloud.</p><a href="https://github.com/gua-project/gua-qa/blob/main/docs/cli.md">Read the QA CLI guide ↗</a></article>
+<article><p class="label">04 &nbsp; / &nbsp; RESULTS</p><div class="project-heading"><h3>Gua Cloud</h3><span class="paper-note paper-note-release">Coming soon</span></div><strong>Review results with your team</strong><p>Share test history and artifacts from your own Runner. Review UI test results and see which images changed in each project.</p><a href="https://cloud.gua-project.dev/">Visit Gua Cloud ↗</a></article>
 </div></section>
-<section id="samples"><p class="label">02 &nbsp; / &nbsp; EXAMPLES</p><h2>サンプルで試す</h2><p>「Start」で次の画面に進み、読み込みが終わると「Back」で戻れる。同じ UI の操作を、使い慣れたエンジンで試せます。</p><div class="links"><a href="https://github.com/gua-project/gua-sample-godot"><small>GDSCRIPT</small>Godot サンプル ↗</a><a href="https://github.com/gua-project/gua-sample-unity/blob/main/README-ja.md"><small>uGUI</small>Unity サンプル ↗</a></div><p>テストを CI に組み込むには、<a href="https://github.com/gua-project/gua-tester">Gua Tester Actions</a> の設定例を参照してください。</p></section>
+<section id="samples"><p class="label">02 &nbsp; / &nbsp; EXAMPLES</p><h2>Try a sample</h2><p>Select Start to open the next screen. Once loading finishes, select Back to return. Try the same interaction in either engine.</p><div class="links"><a href="https://github.com/gua-project/gua-sample-godot"><small>GDSCRIPT</small>Godot sample ↗</a><a href="https://github.com/gua-project/gua-sample-unity"><small>uGUI</small>Unity sample ↗</a></div><p>To run these tests in CI, see the examples in <a href="https://github.com/gua-project/gua-tester">Gua Tester Actions</a>.</p></section>
 </main><footer><strong>Gua Project</strong><a href="https://github.com/gua-project">GitHub Organization ↗</a></footer>
 </body></html>

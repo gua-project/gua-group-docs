@@ -48,3 +48,4 @@ header nav { flex-wrap: wrap; }
   font-weight: 700;
 }
 .discord-button:hover { background: #3741a2; }
+html[lang="en"] .paper-note { font-size: clamp(1.4rem, 2.2vw, 1.85rem); letter-spacing: .02em; }
