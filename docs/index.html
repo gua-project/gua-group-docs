@@ -1,28 +1,88 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore Gua Project tools and samples for game UI automation, playtesting, running tests, and sharing results.">
-<title>Gua Project | Game testing tools</title>
-<link rel="icon" href="./mark.svg" type="image/svg+xml">
-<link rel="stylesheet" href="./style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Gua Project tools and samples for game UI automation, playtesting, running tests and sharing results.">
+  <title>Gua Project | Game testing tools</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header><a class="brand" href="./"><img src="./mark.svg" alt="" width="32" height="32"> Gua Project</a><nav aria-label="Main navigation"><a href="#projects">Projects</a><a href="#samples">Samples</a><a href="https://github.com/gua-project">GitHub ↗</a><a class="discord-button" href="https://discord.gg/B495mwsTKK">Discord</a><a href="./ja/" hreflang="ja" lang="ja">日本語</a></nav></header>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="./mark.svg" alt="" width="34" height="34">Gua Project</a>
+    <nav aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#samples">Samples</a>
+      <a href="https://github.com/gua-project">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://discord.gg/B495mwsTKK">Discord <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </nav>
+    <a class="language" href="./ja/" hreflang="ja" lang="ja"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg> 日本語</a>
+  </div>
+</header>
 <main id="main">
-<section class="hero"><div><p class="label">GUA PROJECT &nbsp; / &nbsp; OVERVIEW</p><h1>Put your game<br>to the test.</h1><p class="lead">Gua Project builds tools to interact with a running game, repeat tests across builds, and review the results with your team.</p><a class="button" href="#projects">Find a tool ↓</a></div>
-<figure><figcaption><span class="dot"></span> SEMANTIC UI TREE <small>Example</small></figcaption><div class="screen"><span class="label">GAME VIEW</span><strong>Title screen</strong><span class="mock">▶ &nbsp; Start</span></div><pre>TitleScreen
-└─ Button
-   ├─ name     <b>Start</b>
-   └─ enabled  <b>true</b></pre></figure></section>
-<section id="projects"><p class="label">01 &nbsp; / &nbsp; PROJECTS</p><h2>Choose a tool</h2><p>The tools share a protocol called Gua. It lets them read the UI and state a game exposes and interact with its controls.</p><div class="grid">
-<article><p class="label">01 &nbsp; / &nbsp; PROTOCOL</p><h3>Gua</h3><strong>Add automation to your game</strong><p>Find a button by name or role, press it, and check the next screen. The guide explains how to integrate Gua with Godot or Unity and choose what your game exposes.</p><a href="https://core.gua-project.dev/">Read the Gua docs ↗</a></article>
-<article><p class="label">02 &nbsp; / &nbsp; PLAYTEST</p><div class="project-heading"><h3>Gua Playtest</h3><span class="paper-note">In development</span></div><strong>Test from the player’s perspective</strong><p>Observe the UI your game exposes to players and follow a scripted sequence of actions. The examples show how to record what the playtest sees and does.</p><a href="https://github.com/gua-project/gua-playtest">Explore Playtest examples ↗</a></article>
-<article><p class="label">03 &nbsp; / &nbsp; TEST RUNNER</p><div class="project-heading"><h3>Gua QA</h3><span class="paper-note paper-note-release">Coming soon</span></div><strong>Run your game tests</strong><p>Use the CLI and Runner to run UI tests, compare images, and collect reports. The guide covers local runs and connecting to Gua Cloud.</p><a href="https://github.com/gua-project/gua-qa/blob/main/docs/cli.md">Read the QA CLI guide ↗</a></article>
-<article><p class="label">04 &nbsp; / &nbsp; RESULTS</p><div class="project-heading"><h3>Gua Cloud</h3><span class="paper-note paper-note-release">Coming soon</span></div><strong>Review results with your team</strong><p>Share test history and artifacts from your own Runner. Review UI test results and see which images changed in each project.</p><a href="https://cloud.gua-project.dev/">Visit Gua Cloud ↗</a></article>
-</div></section>
-<section id="samples"><p class="label">02 &nbsp; / &nbsp; EXAMPLES</p><h2>Try a sample</h2><p>Select Start to open the next screen. Once loading finishes, select Back to return. Try the same interaction in either engine.</p><div class="links"><a href="https://github.com/gua-project/gua-sample-godot"><small>GDSCRIPT</small>Godot sample ↗</a><a href="https://github.com/gua-project/gua-sample-unity"><small>uGUI</small>Unity sample ↗</a></div><p>To run these tests in CI, see the examples in <a href="https://github.com/gua-project/gua-tester">Gua Tester Actions</a>.</p></section>
-</main><footer><strong>Gua Project</strong><a href="https://github.com/gua-project">GitHub Organization ↗</a></footer>
-</body></html>
+  <section class="hero">
+    <div class="wrap intro">
+      <div>
+        <p class="eyebrow">Game testing tools</p>
+        <h1>Put your game<br>to the <span>test.</span></h1>
+        <p class="lead">Automate gameplay, run tests across builds, and review the results with your team.</p>
+        <div class="actions">
+          <a class="button" href="#projects">Explore projects <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="button secondary" href="#samples">Try a sample</a>
+        </div>
+      </div>
+      <img src="./stage.svg" width="600" height="455" alt="">
+    </div>
+  </section>
+  <section id="projects" class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article>
+        <div class="symbol core"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg></div>
+        <h3>Gua</h3>
+        <strong>Automate your game</strong>
+        <p>Connect Godot or Unity to the Gua protocol. Find controls by name or role, press a button and check the next screen.</p>
+        <a href="https://core.gua-project.dev/">Read the docs <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </article>
+      <article>
+        <div class="symbol play"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5h10q4 0 5 11c.5 5-3 5-6 0H8c-3 5-6.5 5-6 0Q3 5 7 5ZM6 10.5h4M8 8.5v4m7-1h.2m2.5-2h.2"/></svg></div>
+        <small>In development</small>
+        <h3>Gua Playtest</h3>
+        <strong>Replay player actions</strong>
+        <p>Follow a scripted sequence of actions and record which controls were available at each step.</p>
+        <a href="https://github.com/gua-project/gua-playtest">View examples <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </article>
+      <article>
+        <div class="symbol qa"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg></div>
+        <h3>Gua QA</h3>
+        <strong>Run tests across builds</strong>
+        <p>Run UI tests, compare screenshots and collect reports with the CLI and Runner.</p>
+        <a href="https://github.com/gua-project/gua-qa/blob/main/docs/cli.md">Read the CLI guide <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </article>
+      <article>
+        <div class="symbol cloud"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 19a5 5 0 0 1-1-10 7 7 0 0 1 13 1 4.6 4.6 0 0 1-1 9Z"/></svg></div>
+        <h3>Gua Cloud</h3>
+        <strong>Review results together</strong>
+        <p>Share reports from your Runner, browse test history and see what changed between screenshots.</p>
+        <a href="https://cloud.gua-project.dev/">Open Gua Cloud <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </article>
+    </div>
+  </section>
+  <section id="samples" class="wrap">
+    <div>
+      <h2>Try a sample</h2>
+      <p>Try the same test in either engine. Select Start, wait for the next screen to load, then select Back.</p>
+      <p>For CI setup, see <a href="https://github.com/gua-project/gua-tester">Gua Tester Actions</a>.</p>
+    </div>
+    <div class="examples">
+      <a href="https://github.com/gua-project/gua-sample-godot">Godot <span>GDScript</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      <a href="https://github.com/gua-project/gua-sample-unity">Unity <span>uGUI</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+  </section>
+</main>
+<footer class="wrap"><strong>Gua Project</strong><a href="https://github.com/gua-project">GitHub <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></footer>
+</body>
+</html>

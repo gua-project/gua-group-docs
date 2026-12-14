@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 455" fill="none" stroke="#19241f" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <path id="cloud" fill="white" d="M0 32a14 14 0 0 1 15-16 22 22 0 0 1 43 2 13 13 0 0 1 17 14Z"/>
+    <g id="tree">
+      <ellipse rx="32" ry="12" fill="#79bd55" stroke="none"/>
+      <path fill="#e39a5c" d="M-7 0v-35H7V0Q0 5-7 0Z"/>
+      <path fill="#37b581" d="M0-115 26-64 17-65 36-24Q0-6-36-24L-17-65-26-64Z"/>
+      <path fill="#198361" stroke="none" d="M2-107 23-66 13-68 33-25Q17-18 3-18L-4-49 6-48-4-80Z"/>
+      <path d="M-17-65Q0-55 17-65M-16-42l-5 10" />
+    </g>
+    <g id="coin">
+      <rect width="28" height="38" rx="14" fill="#ee9838"/>
+      <ellipse cx="10" cy="19" rx="13" ry="19" fill="#ffde55"/>
+      <path d="M10 12v13"/>
+    </g>
+    <path id="star" fill="#ffda4b" d="M0-15Q1-2 12 0Q1 2 0 15Q-2 2-12 0Q-2-2 0-15Z"/>
+    <path id="tile" d="m0 0 39-19 39 19-39 19Z"/>
+    <g id="grass" stroke="#478143" stroke-width="3"><path d="m-5 0-4-5M0-2v-6M5 0l4-5"/></g>
+  </defs>
+  <use href="#cloud" transform="translate(78 85) scale(.88)"/>
+  <use href="#cloud" transform="translate(331 33) scale(.7)"/>
+  <use href="#cloud" transform="translate(496 124) scale(.92)"/>
+  <use href="#star" x="44" y="185"/>
+  <use href="#star" x="183" y="44"/>
+  <use href="#star" x="563" y="324"/>
+  <path fill="#e3e6d9" stroke="none" d="m51 321 241-114 257 116-241 116Z"/>
+  <!-- Floating terrain -->
+  <path fill="#efad71" d="M49 238v54l252 121 252-121v-54Z"/>
+  <path fill="#c68051" d="M301 413v-83l252-92v54Z"/>
+  <path fill="#925a42" stroke="none" d="m326 385 14-7v10l-14 7Zm85-36 12-6v9l-12 6Zm66-35 16-8v12l-16 8Zm42-16 11-5v7l-11 5Z"/>
+  <path fill="#ce824d" stroke="none" d="m68 278 13 6v10l-13-6Zm52 27 24 11v12l-24-11Zm76 43 13 6v10l-13-6Zm55 17 19 9v13l-19-9Z"/>
+  <path fill="#85ce55" d="M49 238v24l69 33v11l21 10v-11l162 78 95-46v11l25-12v-11l132-63v-24Z"/>
+  <path fill="#49aa59" d="M301 383v-26l252-119v24l-132 63v11l-25 12v-11Z"/>
+  <path fill="#b8f277" d="m49 238 252-121 252 121-252 121Z"/>
+  <path stroke="#e1ff9c" stroke-width="5" d="m62 238 239 115 238-115"/>
+  <g fill="#fff0bc" stroke="#799843" stroke-width="2">
+    <use href="#tile" x="195" y="267"/><use href="#tile" x="238" y="288"/>
+    <use href="#tile" x="281" y="309"/><use href="#tile" x="324" y="288"/>
+    <use href="#tile" x="367" y="267"/><use href="#tile" x="324" y="246"/>
+    <use href="#tile" x="367" y="225"/>
+  </g>
+  <use href="#tree" transform="translate(152 215) scale(.87)"/>
+  <use href="#tree" transform="translate(111 244) scale(.62)"/>
+  <use href="#tree" transform="translate(355 181) scale(.73)"/>
+  <use href="#tree" transform="translate(494 240) scale(.85)"/>
+  <use href="#grass" x="184" y="273"/><use href="#grass" x="311" y="336"/>
+  <use href="#grass" x="456" y="263"/><use href="#grass" x="324" y="215"/>
+  <!-- Checkpoint -->
+  <ellipse cx="421" cy="206" rx="30" ry="10" fill="#81c75a" stroke="none"/>
+  <path fill="white" d="M414 206V63h8v143Z"/>
+  <path fill="#ff754f" d="M422 67q20-10 43 0t44-1v49q-21 11-44 1t-43 1Z"/>
+  <path stroke="white" stroke-width="6" d="m448 87 9 11 18-16"/>
+  <circle cx="418" cy="61" r="7" fill="#ffdb54"/>
+  <use href="#coin" x="340" y="228"/><use href="#coin" x="384" y="206"/>
+  <!-- Player -->
+  <ellipse fill="#72b751" stroke="none" cx="244" cy="251" rx="63" ry="18"/>
+  <g stroke-width="5">
+    <path fill="#ff714a" d="M234 179q-34-21-73-6l15 8-11 15q35-14 64 3Z"/>
+    <path fill="#31403b" d="M212 222h67v20l-30 2-4-14-6 14h-27Z"/>
+    <rect x="201" y="235" width="39" height="19" rx="9" fill="white"/>
+    <rect x="251" y="235" width="39" height="19" rx="9" fill="white"/>
+    <rect x="279" y="186" width="24" height="38" rx="12" fill="white" transform="rotate(-34 291 205)"/>
+    <rect x="209" y="172" width="73" height="58" rx="19" fill="white"/>
+    <path fill="#ff764c" d="M208 169h76v21q-35 12-76-2Z"/>
+    <rect x="190" y="188" width="29" height="39" rx="14" fill="white" transform="rotate(25 204 207)"/>
+    <path d="m241 103-10-26"/>
+    <circle cx="230" cy="72" r="10" fill="#bcf675"/>
+    <rect x="180" y="96" width="133" height="85" rx="31" fill="#d9e3df"/>
+    <rect x="194" y="96" width="119" height="85" rx="31" fill="white"/>
+    <rect x="215" y="113" width="96" height="54" rx="20" fill="#1e2e2b"/>
+    <rect x="173" y="125" width="23" height="32" rx="10" fill="#b5f568"/>
+    <path stroke="#bcff7a" stroke-width="10" d="M247 133v13m36-13v13"/>
+    <path stroke-width="4" d="M248 211h13"/>
+  </g>
+  <path d="M310 78l10-15m3 25 17-6M65 336h16m-8-8v16m449-147h13m-6-7v14"/>
+</svg>
