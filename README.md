@@ -9,3 +9,7 @@ Gua、Gua Playtest、Gua QA、Gua Cloud の役割と、Godot・Unity のサン�
 ## GitHub Pages
 
 初回は main ブランチにファイルを push し、リポジトリの Settings → Pages → Build and deployment で **Deploy from a branch**、**main**、**/docs** を選択して保存します。その後は main の更新が反映されます。公開先は [GitHub Pages](https://gua-project.github.io/gua-group-docs/) です。
+
+## お問い合わせ
+
+英語版は `docs/contact/index.html`、日本語版は `docs/ja/contact/index.html` です。共通の `docs/style.css` に加えて `docs/contact.css` を読み込みます。フォームは Formspree に直接 POST します。動作確認の際は実際の問い合わせが届かないよう、送信先へのリクエストをブラウザで遮断してください。
